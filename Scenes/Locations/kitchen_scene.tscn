@@ -36,10 +36,11 @@ offset_bottom = 520.0
 
 [node name="RightCharacter" type="TextureRect" parent="." unique_id=2125243888]
 layout_mode = 0
-offset_left = 802.0
-offset_top = 114.000015
-offset_right = 1197.0
-offset_bottom = 1121.0
+offset_left = 829.0
+offset_top = 183.0
+offset_right = 1224.0
+offset_bottom = 1190.0
+rotation = 0.05235988
 scale = Vector2(0.7, 0.7)
 texture = ExtResource("3_dkc1t")
 

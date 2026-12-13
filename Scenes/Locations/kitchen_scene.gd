@@ -11,11 +11,39 @@ var current_line := 0
 var dialogue = [
 	{
 		"name":"Luke",
-		"text":"What's up tart"
+		"text":"What's up tart."
 	},
 	{
 		"name":"You",
-		"text":"ffs hi Luke"
+		"text":"FFS hi Luke."
+	},
+	{
+		"name":"Luke",
+		"text":"Hiiii."
+	},
+	{
+		"name":"You",
+		"text":"Wheres my lovely darling boyfriend"
+	},
+	{
+		"name":"Luke",
+		"text":"Gay."
+	},
+	{
+		"name":"Luke",
+		"text":"I saw him when I got up."
+	},
+	{
+		"name":"Luke",
+		"text":"Have u tried opening your eyes."
+	},
+	{
+		"name":"You",
+		"text":"Yep cheers mate kys."
+	},
+	{
+		"name":"You",
+		"text":"Guess I'll just go look for him then."
 	},
 ]
 
