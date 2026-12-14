@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://47wo0nr283ky"]
 
-[ext_resource type="Script" uid="uid://clg6w2skv7j4d" path="res://Scenes/Locations/bedroom_scene.gd" id="1_ura5v"]
-[ext_resource type="Texture2D" uid="uid://ciuop3k16sups" path="res://Assets/BackGrounds/Bedroom.jpg" id="2_ura5v"]
+[ext_resource type="Texture2D" uid="uid://ff7ywnpvq81m" path="res://Assets/BackGrounds/Bedroom.jpg" id="2_ura5v"]
 
 [node name="DefaultScene" type="Control" unique_id=339357677]
 layout_mode = 3
@@ -10,7 +9,6 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_ura5v")
 
 [node name="Background" type="TextureRect" parent="." unique_id=1876802541]
 layout_mode = 1

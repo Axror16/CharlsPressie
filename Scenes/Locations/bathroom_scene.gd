@@ -62,7 +62,7 @@ func show_external_choices():
 	show_choices([
 		{
 			"text": "better check outside",
-			"scene": "res://Scenes/Locations/outside_scene.tscn"
+			"scene": "res://Scenes/Locations/outside_flat.tscn"
 		}
 	])
 

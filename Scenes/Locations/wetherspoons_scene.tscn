@@ -1,0 +1,93 @@
+[gd_scene format=3 uid="uid://c408f0h0nglmg"]
+
+[ext_resource type="Script" uid="uid://bqkemajnf5xwq" path="res://Scenes/Locations/wetherspoons_scene.gd" id="1_wdvi2"]
+[ext_resource type="Texture2D" uid="uid://82kdsm5pbfvj" path="res://Assets/BackGrounds/Wetherspoons.JPG" id="2_83r73"]
+[ext_resource type="Texture2D" uid="uid://b6shr8rxt671f" path="res://Assets/Characters/NorfFC.jpg" id="3_wxgey"]
+
+[node name="WetherspoonsScene" type="Control" unique_id=339357677]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_wdvi2")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1876802541]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 1673.0
+offset_bottom = 941.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.437, 0.437)
+texture = ExtResource("2_83r73")
+
+[node name="LeftCharacter" type="TextureRect" parent="." unique_id=1253072152]
+layout_mode = 0
+offset_left = 50.0
+offset_top = 260.0
+offset_right = 445.0
+offset_bottom = 520.0
+
+[node name="RightCharacter" type="TextureRect" parent="." unique_id=2125243888]
+layout_mode = 0
+offset_left = 797.0
+offset_top = 219.0
+offset_right = 1192.0
+offset_bottom = 519.0
+texture = ExtResource("3_wxgey")
+
+[node name="DialogueBox" type="Panel" parent="." unique_id=231382624]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -200.0
+offset_bottom = 0.00012207031
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="NameLabel" type="Label" parent="DialogueBox" unique_id=353689435]
+layout_mode = 1
+offset_left = 20.0
+offset_top = 10.0
+offset_right = 320.0
+offset_bottom = 50.0
+theme_type_variation = &"HeaderMedium"
+text = "Charlotte"
+vertical_alignment = 1
+
+[node name="DialogueText" type="RichTextLabel" parent="DialogueBox" unique_id=967906401]
+clip_contents = false
+layout_mode = 1
+offset_left = 20.0
+offset_top = 50.0
+offset_right = 1260.0
+offset_bottom = 190.0
+text = "Hello World THIS IS A TEST MERRY CHRISTADS"
+autowrap_trim_flags = 0
+
+[node name="ChoiceContainer" type="VBoxContainer" parent="." unique_id=1366892068]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -147.0
+offset_top = -106.0
+offset_right = 147.0
+offset_bottom = 106.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ChoiceButton" type="Button" parent="ChoiceContainer" unique_id=1956790643]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+
+[node name="MusicPlayer" type="AudioStreamPlayer2D" parent="." unique_id=765737525]
